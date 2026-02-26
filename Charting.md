@@ -1,6 +1,6 @@
 # How-to (ONLY WINDOWS):
 
-1. Open `engine.sb3` at [TurboWarp](https://turbowarp.org/editor). Go into the `chart` sprite and, in the `sounds` tab, import your song.
+1. Open [engine.sb3](https://github.com/bungerFan192/ujl-style-game/blob/main/engine.sb3) at [TurboWarp](https://turbowarp.org/editor). Go into the `chart` sprite and, in the `sounds` tab, import your song.
 <img width="743" height="474" alt="an imported song in the sounds tab" src="https://github.com/user-attachments/assets/bebd89f7-b565-48fe-b162-6578f907bfb9" />
 
 2. Go get [ujl-vc-gen](https://gamebanana.com/tools/13279), which you will use to _acually chart_ your song.
